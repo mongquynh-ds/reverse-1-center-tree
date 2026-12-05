@@ -1,0 +1,16 @@
+# Bỏ qua dữ liệu thô dung lượng lớn (WonderProxy, Kaggle)
+data/raw/
+*.gz
+*.zip
+
+# Bỏ qua tệp rác của Python và Jupyter Notebook
+**/__pycache__/
+*.py[cod]
+**/.ipynb_checkpoints/
+.venv/
+venv/
+
+# Bỏ qua tệp cấu hình cục bộ
+.vscode/
+Thumbs.db
+desktop.ini

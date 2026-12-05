@@ -1,0 +1,8 @@
+Chi_tieu;Truoc_xu_ly;Sau_xu_ly
+Số cụm máy chủ (đỉnh $n$);$246$ (thô);$246$ (liên thông MST)
+Số bản ghi / liên kết;$2.944.725$ dòng ping 24h;$29.753$ cạnh sạch $\rightarrow$ $245$ cạnh MST
+Số cặp ngoại lai vật lý bị loại;$27$ cặp ($l_e < 2D/c_0$);$0$ (đã kiểm định $\underline{l}_e > 0$)
+Trọng số $w_v$ (triệu người);Ghép từ \texttt{worldcities.csv};Min $0{,}024$ | Med $1{,}48$ | Max $39{,}10$
+Độ trễ tuyến $l_e$ trên cây (ms);Trung bình 2 chiều RTT;Min $0{,}83$ | Med $10{,}25$ | Max $140{,}01$
+Giới hạn rút ngắn $\overline{x}_e$ (ms);Theo sàn quang $200$ km/ms;Med $5{,}18$ | Tổng $X_{\text{tot}} = 2.288{,}66$
+Máy chủ Trung tâm $v^*$ và $D_{\max}$ đầu;Giải 1-Center cổ điển trên $T$;Copenhagen | $D_{\max}^{(0)} = 9.409{,}37$
