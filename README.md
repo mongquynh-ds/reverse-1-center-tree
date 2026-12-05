@@ -81,7 +81,7 @@ Trước khi chạy các notebook Chương 4, tải và đặt 3 tệp dữ li�
 
 1. **Minh họa điểm gãy Chương 2:**
    ```bash
-   python ch2_kth_max_breakpoints.py
+   python ch2_plot_breakpoints.py
    ```
 2. **Kiểm chứng và đo độ phức tạp thuật toán Chương 3:**  
    Mở Jupyter Notebook / VS Code và chạy lần lượt:
