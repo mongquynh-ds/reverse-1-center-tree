@@ -1,7 +1,7 @@
 # Bài toán 1-Center ngược trên cây có trọng số và ứng dụng
 
 **Đồ án 1 — Ngành Khoa học Dữ liệu**  
-**Trường Đại học Kỹ thuật - Công nghệ Cần Thơ (CTUT)**  
+**Trường Đại học Kỹ thuật - Công nghệ Cần Thơ**  
 **Sinh viên thực hiện:** Võ Thị Mộng Quỳnh - KHDL2411047  
 **Năm thực hiện:** 2026
 
